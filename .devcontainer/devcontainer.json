@@ -7,5 +7,6 @@
     ],
     "settings": {
         "terminal.integrated.defaultProfile.linux": "bash"
-    }
+    },
+    "onCreateCommand": "gh codespace ports visibility 5173:public"
 }
